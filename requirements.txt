@@ -1,0 +1,12 @@
+faker
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+python-dotenv
+scikit-learn
+xgboost
+streamlit
+fastapi
+uvicorn
+pydantic

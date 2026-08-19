@@ -1,0 +1,19 @@
+# Environment variables — NEVER commit this, it contains your database password
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated data files — these are reproducible by running the generator
+# scripts, so they don't need to live in git (keeps the repo small and
+# avoids committing what is effectively a database dump)
+*.csv
+
+# OS/editor clutter
+.DS_Store
+.vscode/
+*.log
