@@ -5,6 +5,23 @@ typologies in transaction data, built around Indian regulatory context
 (PMLA 2002 / FIU-IND reporting thresholds) rather than generic fraud
 benchmarks.
 
+## Screenshots
+
+**Analyst dashboard — live alert queue, risk-ranked**
+![Dashboard overview](screenshots/dashboard-overview.png)
+
+**Fully auditable alert explanation — every claim traces to a real computed value**
+![Alert explanation](screenshots/alert-explanation.png)
+
+**Analyst feedback loop — decisions persist live to PostgreSQL**
+![Feedback loop](screenshots/feedback-loop.png)
+
+**FastAPI backend — interactive auto-generated docs**
+![FastAPI docs](screenshots/fastapi-docs.png)
+
+**Backtesting results — honest, comparative evaluation**
+![Backtest results](screenshots/backtest-results.png)
+
 ## Why this project is different
 
 Most public AML repositories train a GNN or Keras classifier on a public
